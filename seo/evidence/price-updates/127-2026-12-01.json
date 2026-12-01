@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-01",
+  "authority": "Owner requested price update",
+  "productId": 127,
+  "product": "AWS Bedrock 32 vCPUs 50 RPM",
+  "previousPriceUsd": 70,
+  "priceUsd": 120,
+  "unitUsdt": 120,
+  "url": "https://cloudssupply.site/product/aws-bedrock-32-vcpus-50-rpm-127/"
+}

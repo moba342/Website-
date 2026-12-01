@@ -1,0 +1,14 @@
+{
+  "origin": "http://localhost:4181",
+  "results": [
+    "/ $120.00 PASS",
+    "/all-products/ $120.00 PASS",
+    "/provider/aws/ $120.00 PASS",
+    "/bedrock-api/ $120.00 PASS",
+    "/aws-bedrock-api-key/ $120.00 PASS",
+    "/aws-account-configurator/ $120.00 PASS",
+    "Product metadata, guide, structured Offer and cart persistence at 120 USD each / 240 USDT for two: PASS",
+    "Old $70 payment drafts require support review: PASS"
+  ],
+  "status": "PASS"
+}

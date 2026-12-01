@@ -326,7 +326,7 @@
     "providerSlug": "aws",
     "id": 127,
     "name": "AWS Bedrock 32 vCPUs 50 RPM",
-    "price": 70,
+    "price": 120,
     "group": "AWS Bedrock AI accounts",
     "kind": "Amazon Bedrock",
     "features": [
@@ -342,7 +342,7 @@
     "referencePrice": false,
     "userPrice": true,
     "priceSource": "Merchant price list · 2026-11-27",
-    "desc": "Buy AWS Bedrock 32 vCPUs 50 RPM Account for $70.00 USD. Review the AWS Bedrock 32 vCPUs 50 RPM listing and confirm the stated specifications before payment. The account purchase price is separate from provider usage fees."
+    "desc": "Buy AWS Bedrock 32 vCPUs 50 RPM Account for $120.00 USD. Review the AWS Bedrock 32 vCPUs 50 RPM listing and confirm the stated specifications before payment. The account purchase price is separate from provider usage fees."
   },
   {
     "provider": "Amazon Web Services",

@@ -14,9 +14,9 @@
       "buy aws accounts online",
       "aws account marketplace"
     ],
-    "visibleHash": "67e3978c69db54c10b9f61182b3b509a7ba9fee1bfd92dcc5a8d60b8e1d49c8e",
+    "visibleHash": "19774aacd4449c9cc9a7d1c356f1304c8ccfdd19b0a6a0a66bb3d0eee05f8a85",
     "socialType": "website",
-    "schemaHash": "630858c170f27d7bcc61d8bce4125415aaaf4d099a4b93af66a5f67796206ced"
+    "schemaHash": "026431ec81a3b487db0b37911093b9bb96328423951cb6b6d2b7bbf06fb14103"
   },
   {
     "route": "all-products",
@@ -33,7 +33,7 @@
       "cloud account prices",
       "cloud api products for sale"
     ],
-    "visibleHash": "6f5790c87a13abd2f112ebd448df03d01a0d1fd4e908d5e8c652e9f650320bd2",
+    "visibleHash": "00ac85e4b5cec527836db6e6c7ee5977d5ed19d24ec27e679585cbedacaca086",
     "socialType": "website",
     "schemaHash": "c9cd5661c9df29fbd48dc2984ac40f95b29de50a05ac0ebe2c8eb1f01c9af67f"
   },
@@ -90,7 +90,7 @@
       "amazon bedrock account pricing",
       "bedrock request quota tiers"
     ],
-    "visibleHash": "6b31b7cb4699c24888634319d8f778af85ed75c20ae1554aa45037484c03ff6d",
+    "visibleHash": "a058a596285357c67a9b60203e9258cfa2b6286b8f8daa8668effd6c4a38ed76",
     "socialType": "website",
     "schemaHash": "409916c074ec5af28ed4c35010020a6d315850bc9986bdf42a7b1abb21602636"
   },
@@ -109,9 +109,9 @@
       "aws bedrock api access for sale",
       "purchase amazon bedrock api access"
     ],
-    "visibleHash": "217455ca5bf450e41733448c72979987bcb803c7b7c3a858685bb8ab7f45c33e",
+    "visibleHash": "8e5993f5ab9f23119b5bf21f96a3811127068b57db27821dd6a6a7c553d81561",
     "socialType": "website",
-    "schemaHash": "1160430481ec403b61353540219f43286b7330922225dec2a52a98368ede636f"
+    "schemaHash": "32748895b10610ffa76e9ccc45563edf7b5c06854e546ebabd79fd527e3fea6c"
   },
   {
     "route": "aws-account-configurator",
@@ -128,7 +128,7 @@
       "compare aws account variation prices",
       "aws account purchase selector"
     ],
-    "visibleHash": "a7c6938af954a16c284bf619814014e8f18cccdf7f949d16262cd91477a41f10",
+    "visibleHash": "04b6815cb3dc342b69018b026a562d00aca944109e465f69f9f66e70dcec1466",
     "socialType": "website",
     "schemaHash": "690874851c891cbcd527338e348a5303237f1f5efcd73f9fb7a6d5a7df28e34b"
   },
@@ -204,7 +204,7 @@
       "amazon web services account pricing",
       "amazon web services account purchase guide"
     ],
-    "visibleHash": "9e3cb30f82732746a6fea416d8ebc3d2460ea3cde6bd0b1a55ca3f7f0c5a1d2c",
+    "visibleHash": "1a1db9ddfbaa2c0663a376a5a9250b6cfd933a78b4ee9cf6bc905e8e8655941d",
     "socialType": "website",
     "schemaHash": "4dbe7ca287f663b498171db5864f438af1930e1d78924109b7a5f154b8355044"
   },
@@ -727,7 +727,7 @@
     "type": "product",
     "name": "AWS Bedrock 32 vCPUs 50 RPM",
     "title": "Buy AWS Bedrock 32 vCPUs 50 RPM Account | CloudsSupply",
-    "description": "Buy AWS Bedrock 32 vCPUs 50 RPM Account. Review specifications, purchase requirements and the $70.00 USD account price.",
+    "description": "Buy AWS Bedrock 32 vCPUs 50 RPM Account. Review specifications, purchase requirements and the $120.00 USD account price.",
     "h1": "Buy AWS Bedrock 32 vCPUs 50 RPM Account",
     "robots": "index, follow, max-image-preview:large",
     "primary": "buy aws bedrock 32 vcpus 50 rpm account",
@@ -736,9 +736,9 @@
       "aws bedrock 32 vcpus 50 rpm account purchase requirements",
       "aws bedrock 32 vcpus 50 rpm account delivery"
     ],
-    "visibleHash": "59d288b98c444a98f7ffc21a1915ee39e386efd26695d33f426b1564693bdf4a",
+    "visibleHash": "06eec253cd55f6a99507718ff002353606a622e608f97627fa9bb6a74c94a701",
     "socialType": "product",
-    "schemaHash": "90042944301d93143bfc675ab749bffe0fb84c5849f4da5c0475831aac3687c2"
+    "schemaHash": "9d95612789d98a3d3ebd8d8102b470f175210e27b85ddf2559c0c021577f39c8"
   },
   {
     "route": "product/aws-bedrock-256-vcpus-10k-rpm-117",

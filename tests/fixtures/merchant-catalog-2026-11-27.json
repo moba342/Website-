@@ -186,7 +186,7 @@
     "providerSlug": "aws",
     "id": 127,
     "name": "AWS Bedrock 32 vCPUs 50 RPM",
-    "price": 70,
+    "price": 120,
     "group": "AWS Bedrock AI accounts",
     "kind": "Amazon Bedrock",
     "features": [

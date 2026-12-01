@@ -13,7 +13,7 @@ Amazon Web Services,AWS credit accounts,110,AWS 10K Credits,2500
 Amazon Web Services,AWS credit accounts,111,AWS 25K Credits,6500
 Amazon Web Services,AWS credit accounts,113,AWS 100K Credits,18000
 Amazon Web Services,AWS Bedrock AI accounts,124,AWS Bedrock 32 vCPUs 10 RPM,70
-Amazon Web Services,AWS Bedrock AI accounts,127,AWS Bedrock 32 vCPUs 50 RPM,70
+Amazon Web Services,AWS Bedrock AI accounts,127,AWS Bedrock 32 vCPUs 50 RPM,120
 Amazon Web Services,AWS Bedrock AI accounts,117,AWS Bedrock 256 vCPUs 10K RPM,900
 Amazon Web Services,AWS Bedrock AI accounts,121,AWS Bedrock 512 vCPUs 10K RPM High TPM,5500
 Amazon Web Services,AWS Bedrock AI accounts,128,AWS Bedrock 640 vCPUs 10K RPM High TPM F5.2,6500
